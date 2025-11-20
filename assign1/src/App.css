@@ -1,0 +1,76 @@
+/* Ensure full screen background is clean */
+body {
+  margin: 0;
+  padding: 0;
+  background: #f4f6f8 !important;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* App wrapper full width */
+.App {
+  width: 127%;
+  min-height: 100vh;
+ 
+  background: #f4f6f8;
+}
+
+/* Title */
+.App h1 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-top: 20px;
+}
+
+
+/* ------------------------------
+   User list container
+------------------------------- */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  
+  /* Make it full width */
+  width: 100%;
+  max-width: 1200px;
+
+  /* Center the whole grid */
+  margin: 0 auto;
+
+  padding: 20px 0;
+}
+
+
+/* ------------------------------
+   User Card Styling
+------------------------------- */
+.user-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.2s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.user-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.user-card p {
+  margin: 5px 0;
+  color: #555;
+}
+.UserList {
+  width: 100%;
+}
